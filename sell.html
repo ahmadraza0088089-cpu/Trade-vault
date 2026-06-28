@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sell Your Products — TradeVault</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <header class="site-header" id="siteHeader"></header>
+
+  <main class="sell-page">
+    <div class="sell-hero">
+      <div class="container">
+        <h1>List your item in minutes</h1>
+        <p>Reach millions of buyers. Zero listing fees on your first 50 items.</p>
+      </div>
+    </div>
+
+    <div class="container sell-layout">
+      <div class="sell-form-wrap">
+        <form class="sell-form" id="sellForm">
+          <div class="form-section">
+            <h2>Item Details</h2>
+            <div class="form-group">
+              <label for="itemTitle">Title *</label>
+              <input type="text" id="itemTitle" required maxlength="80" placeholder="e.g. Sony WH-1000XM5 Wireless Headphones — Like New">
+              <span class="char-count"><span id="titleCount">0</span>/80</span>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="itemCategory">Category *</label>
+                <select id="itemCategory" required>
+                  <option value="">Select category</option>
+                  <option value="electronics">Electronics</option>
+                  <option value="fashion">Fashion</option>
+                  <option value="home">Home & Garden</option>
+                  <option value="sports">Sports</option>
+                  <option value="collectibles">Collectibles</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="itemCondition">Condition *</label>
+                <select id="itemCondition" required>
+                  <option value="new">New</option>
+                  <option value="used">Used</option>
+                  <option value="refurbished">Refurbished</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="itemDesc">Description *</label>
+              <textarea id="itemDesc" required rows="5" placeholder="Describe your item — condition, features, what's included..."></textarea>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h2>Photos</h2>
+            <p class="form-hint">Add up to 8 photos. First photo is the cover image.</p>
+            <div class="photo-upload" id="photoUpload">
+              <div class="photo-dropzone" id="photoDropzone">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+                <p>Drag photos here or <label for="photoInput" class="upload-link">browse files</label></p>
+                <input type="file" id="photoInput" accept="image/*" multiple hidden>
+              </div>
+              <div class="photo-preview-grid" id="photoPreview"></div>
+            </div>
+            <div class="form-group">
+              <label for="imageUrl">Or paste image URL</label>
+              <input type="url" id="imageUrl" placeholder="https://example.com/your-product.jpg">
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h2>Pricing & Format</h2>
+            <div class="format-toggle">
+              <label class="format-option">
+                <input type="radio" name="listingType" value="buy-now" checked>
+                <span class="format-card">
+                  <strong>Buy It Now</strong>
+                  <small>Fixed price — instant purchase</small>
+                </span>
+              </label>
+              <label class="format-option">
+                <input type="radio" name="listingType" value="auction">
+                <span class="format-card">
+                  <strong>Auction</strong>
+                  <small>Buyers bid — highest wins</small>
+                </span>
+              </label>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="itemPrice">Price (USD) *</label>
+                <div class="input-prefix">
+                  <span>$</span>
+                  <input type="number" id="itemPrice" required min="0.01" step="0.01" placeholder="0.00">
+                </div>
+              </div>
+              <div class="form-group auction-only hidden" id="auctionFields">
+                <label for="auctionDuration">Duration</label>
+                <select id="auctionDuration">
+                  <option value="3">3 days</option>
+                  <option value="5">5 days</option>
+                  <option value="7" selected>7 days</option>
+                  <option value="10">10 days</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="itemQty">Quantity</label>
+              <input type="number" id="itemQty" value="1" min="1" max="999">
+            </div>
+          </div>
+
+          <div class="form-section">
+            <h2>Shipping</h2>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="shipCost">Shipping cost</label>
+                <div class="input-prefix">
+                  <span>$</span>
+                  <input type="number" id="shipCost" value="0" min="0" step="0.01">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="shipTime">Handling time</label>
+                <select id="shipTime">
+                  <option value="1">1 business day</option>
+                  <option value="2" selected>2 business days</option>
+                  <option value="3">3 business days</option>
+                  <option value="5">5 business days</option>
+                </select>
+              </div>
+            </div>
+            <label class="checkbox-label"><input type="checkbox" id="freeShipping"> Offer free shipping</label>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" class="btn btn-ghost" id="previewBtn">Preview Listing</button>
+            <button type="submit" class="btn btn-primary btn-lg">Publish Listing</button>
+          </div>
+        </form>
+      </div>
+
+      <aside class="sell-sidebar">
+        <div class="preview-card" id="livePreview">
+          <h3>Live Preview</h3>
+          <div class="preview-product">
+            <div class="preview-image" id="previewImage">
+              <span>No image yet</span>
+            </div>
+            <div class="preview-details">
+              <h4 id="previewTitle">Your listing title</h4>
+              <p class="preview-price" id="previewPrice">$0.00</p>
+              <p class="preview-meta" id="previewMeta">Buy It Now · New</p>
+            </div>
+          </div>
+        </div>
+        <div class="tips-card">
+          <h3>Selling Tips</h3>
+          <ul>
+            <li>Use clear, well-lit photos from multiple angles</li>
+            <li>Write detailed titles with brand and model names</li>
+            <li>Price competitively — check similar listings</li>
+            <li>Respond to buyer messages within 24 hours</li>
+          </ul>
+        </div>
+        <div class="my-listings" id="myListings">
+          <h3>Your Listings <span id="listingCount">0</span></h3>
+          <div class="my-listings-list" id="myListingsList"></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <div class="toast-container" id="toastContainer"></div>
+  <footer class="site-footer"></footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/sell.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product — TradeVault</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <header class="site-header" id="siteHeader"></header>
+
+  <main class="product-page" id="productPage">
+    <div class="container">
+      <div class="breadcrumb product-breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <a href="shop.html" id="bcCategory">Shop</a>
+        <span>/</span>
+        <span id="bcTitle">Product</span>
+      </div>
+
+      <div class="product-layout" id="productContent">
+        <div class="product-gallery">
+          <div class="gallery-main" id="galleryMain">
+            <img src="" alt="" id="mainImage">
+          </div>
+          <div class="gallery-thumbs" id="galleryThumbs"></div>
+        </div>
+
+        <div class="product-info">
+          <div class="product-badges" id="productBadges"></div>
+          <h1 id="productTitle"></h1>
+          <div class="product-rating" id="productRating"></div>
+          <div class="product-price-block">
+            <span class="product-price" id="productPrice"></span>
+            <span class="product-shipping" id="productShipping"></span>
+          </div>
+          <div class="auction-block hidden" id="auctionBlock">
+            <div class="auction-timer">
+              <span>Time left:</span>
+              <strong id="auctionTimeLeft">--</strong>
+            </div>
+            <div class="auction-bids"><span id="bidCount">0</span> bids</div>
+          </div>
+          <p class="product-condition" id="productCondition"></p>
+          <div class="product-actions">
+            <div class="qty-selector">
+              <button type="button" id="qtyMinus">−</button>
+              <input type="number" id="qtyInput" value="1" min="1" max="99">
+              <button type="button" id="qtyPlus">+</button>
+            </div>
+            <button class="btn btn-primary btn-lg" id="addToCartBtn">Add to Cart</button>
+            <button class="btn btn-accent btn-lg" id="buyNowBtn">Buy It Now</button>
+          </div>
+          <button class="btn btn-ghost btn-block watch-btn" id="watchBtn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            Add to Watchlist
+          </button>
+          <div class="seller-card" id="sellerCard"></div>
+        </div>
+      </div>
+
+      <div class="product-details-tabs">
+        <div class="tabs-nav">
+          <button class="tab-btn active" data-tab="description">Description</button>
+          <button class="tab-btn" data-tab="specs">Specifications</button>
+          <button class="tab-btn" data-tab="shipping">Shipping & Returns</button>
+          <button class="tab-btn" data-tab="reviews">Reviews</button>
+        </div>
+        <div class="tab-panel active" id="tab-description"></div>
+        <div class="tab-panel" id="tab-specs"></div>
+        <div class="tab-panel" id="tab-shipping"></div>
+        <div class="tab-panel" id="tab-reviews"></div>
+      </div>
+
+      <section class="section related-section">
+        <h2>You may also like</h2>
+        <div class="product-grid" id="relatedGrid"></div>
+      </section>
+    </div>
+  </main>
+
+  <div class="toast-container" id="toastContainer"></div>
+  <footer class="site-footer"></footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/product.js"></script>
+</body>
+</html>

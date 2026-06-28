@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TradeVault — Buy and sell anything. The marketplace built for serious sellers and smart shoppers.">
+  <title>TradeVault — Buy & Sell Anything</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-top">
+      <div class="container header-top-inner">
+        <span class="header-promo">Free shipping on orders over $49 · Seller protection included</span>
+        <div class="header-top-links">
+          <a href="sell.html">Start Selling</a>
+          <a href="dashboard.html">Admin Dashboard</a>
+          <a href="#">Help</a>
+          <a href="#">Track Order</a>
+        </div>
+      </div>
+    </div>
+    <div class="container header-main">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">TV</span>
+        <span class="logo-text">TradeVault</span>
+      </a>
+      <form class="search-bar" id="searchForm" role="search">
+        <select class="search-category" aria-label="Search category">
+          <option value="all">All Categories</option>
+          <option value="electronics">Electronics</option>
+          <option value="fashion">Fashion</option>
+          <option value="home">Home & Garden</option>
+          <option value="sports">Sports</option>
+          <option value="collectibles">Collectibles</option>
+        </select>
+        <input type="search" id="searchInput" placeholder="Search 2 million+ listings..." autocomplete="off">
+        <button type="submit" aria-label="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        </button>
+      </form>
+      <nav class="header-actions">
+        <a href="#" class="header-action" id="accountBtn">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span>Account</span>
+        </a>
+        <a href="cart.html" class="header-action cart-link">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
+          <span>Cart</span>
+          <em class="cart-badge" id="cartBadge">0</em>
+        </a>
+      </nav>
+    </div>
+    <nav class="header-nav">
+      <div class="container header-nav-inner">
+        <button class="nav-hamburger" id="navToggle" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="shop.html">Shop All</a></li>
+          <li><a href="shop.html?cat=electronics">Electronics</a></li>
+          <li><a href="shop.html?cat=fashion">Fashion</a></li>
+          <li><a href="shop.html?cat=home">Home</a></li>
+          <li><a href="shop.html?cat=sports">Sports</a></li>
+          <li><a href="shop.html?cat=collectibles">Collectibles</a></li>
+          <li><a href="sell.html" class="nav-sell">Sell on TradeVault</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="hero-eyebrow">Trusted by 840,000+ sellers worldwide</p>
+          <h1>Buy smart.<br>Sell bold.<br><span class="hero-accent">Own the deal.</span></h1>
+          <p class="hero-desc">Auctions, fixed prices, and verified sellers — everything you need in one marketplace that actually respects your time.</p>
+          <div class="hero-cta">
+            <a href="shop.html" class="btn btn-primary">Browse Listings</a>
+            <a href="sell.html" class="btn btn-ghost">List Your Item</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>2.1M+</strong><span>Active listings</span></div>
+            <div><strong>98.7%</strong><span>Positive feedback</span></div>
+            <div><strong>48hr</strong><span>Avg. delivery</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="scene-3d" id="heroScene">
+            <div class="orbit-ring ring-1"></div>
+            <div class="orbit-ring ring-2"></div>
+            <div class="orbit-ring ring-3"></div>
+            <div class="floating-card card-main" data-tilt>
+              <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop" alt="Premium headphones">
+              <div class="floating-card-info">
+                <span class="tag tag-hot">Trending</span>
+                <h3>Studio Pro X Headphones</h3>
+                <p class="price">$189.99</p>
+              </div>
+            </div>
+            <div class="floating-card card-secondary" data-tilt>
+              <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&h=300&fit=crop" alt="Smart watch">
+              <p class="price-sm">$249.00</p>
+            </div>
+            <div class="floating-card card-tertiary" data-tilt>
+              <img src="https://images.unsplash.com/photo-1546868871-7041f02a2f36?w=250&h=250&fit=crop" alt="Vintage camera">
+              <p class="price-sm">$412.50</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-bar">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <div><strong>Buyer Protection</strong><span>Full refund if item doesn't arrive</span></div>
+        </div>
+        <div class="trust-item">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="4" width="22" height="16" rx="2"/><path d="M1 10h22"/></svg>
+          <div><strong>Secure Payments</strong><span>256-bit encrypted checkout</span></div>
+        </div>
+        <div class="trust-item">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          <div><strong>Fast Shipping</strong><span>Same-day dispatch available</span></div>
+        </div>
+        <div class="trust-item">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+          <div><strong>Verified Sellers</strong><span>Identity-checked merchants</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section categories-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Shop by Category</h2>
+          <a href="shop.html" class="link-arrow">View all categories →</a>
+        </div>
+        <div class="category-grid" id="categoryGrid"></div>
+      </div>
+    </section>
+
+    <section class="section deals-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-tag">Limited time</span>
+            <h2>Today's Best Deals</h2>
+          </div>
+          <div class="deal-timer" id="dealTimer">
+            <span>Ends in</span>
+            <div class="timer-digits">
+              <span id="timerH">05</span>:<span id="timerM">42</span>:<span id="timerS">18</span>
+            </div>
+          </div>
+        </div>
+        <div class="product-grid" id="dealsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section featured-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Featured Listings</h2>
+          <div class="filter-tabs" id="homeFilterTabs">
+            <button class="tab active" data-filter="all">All</button>
+            <button class="tab" data-filter="auction">Auctions</button>
+            <button class="tab" data-filter="buy-now">Buy It Now</button>
+            <button class="tab" data-filter="new">New Arrivals</button>
+          </div>
+        </div>
+        <div class="product-grid" id="featuredGrid"></div>
+        <div class="section-cta reveal">
+          <a href="shop.html" class="btn btn-outline">Load More Listings</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="seller-cta">
+      <div class="container seller-cta-inner reveal">
+        <div class="seller-cta-content">
+          <h2>Turn your closet, garage, or side hustle into income</h2>
+          <p>List in under 2 minutes. No listing fees on your first 50 items. Get paid within 24 hours of delivery confirmation.</p>
+          <ul class="seller-perks">
+            <li>Free professional photo tools</li>
+            <li>Built-in shipping label generator</li>
+            <li>Real-time analytics dashboard</li>
+          </ul>
+          <a href="sell.html" class="btn btn-primary btn-lg">Start Selling Free</a>
+        </div>
+        <div class="seller-cta-visual">
+          <div class="dashboard-mock">
+            <div class="mock-header">
+              <span>Seller Dashboard</span>
+              <span class="mock-live">● Live</span>
+            </div>
+            <div class="mock-stats">
+              <div class="mock-stat"><span>Revenue</span><strong>$4,280</strong><em>+23%</em></div>
+              <div class="mock-stat"><span>Orders</span><strong>47</strong><em>+12%</em></div>
+              <div class="mock-stat"><span>Views</span><strong>1.2k</strong><em>+8%</em></div>
+            </div>
+            <div class="mock-chart">
+              <div class="bar" style="--h:60%"></div>
+              <div class="bar" style="--h:80%"></div>
+              <div class="bar" style="--h:45%"></div>
+              <div class="bar" style="--h:90%"></div>
+              <div class="bar" style="--h:70%"></div>
+              <div class="bar" style="--h:95%"></div>
+              <div class="bar" style="--h:55%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-mark">TV</span>
+          <span class="logo-text">TradeVault</span>
+        </a>
+        <p>The marketplace where deals happen. Built for buyers who know value and sellers who mean business.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Buy</h4>
+        <a href="shop.html">All Listings</a>
+        <a href="shop.html?cat=electronics">Electronics</a>
+        <a href="shop.html?cat=fashion">Fashion</a>
+        <a href="#">Daily Deals</a>
+      </div>
+      <div class="footer-col">
+        <h4>Sell</h4>
+        <a href="sell.html">Start Selling</a>
+        <a href="dashboard.html">Admin Dashboard</a>
+        <a href="#">Seller Hub</a>
+        <a href="#">Fees & Pricing</a>
+        <a href="#">Shipping Tools</a>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <a href="#">Help Center</a>
+        <a href="#">Contact Us</a>
+        <a href="#">Returns</a>
+        <a href="#">Safety Center</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© 2026 TradeVault Inc. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
